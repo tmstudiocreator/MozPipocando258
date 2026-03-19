@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moz Pipocando 258</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Moz Pipocando 258</h1>
+      <p>Descubra ideias incríveis num feed estilo Pinterest.</p>
+      <form id="search-form" class="search" aria-label="Pesquisar ideias">
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Pesquisar por título, categoria ou cor..."
+          autocomplete="off"
+        />
+        <button type="submit">Pesquisar</button>
+      </form>
+    </header>
+
+    <main>
+      <section class="toolbar" aria-label="Filtros por categoria">
+        <button class="chip active" data-category="Todas">Todas</button>
+      </section>
+
+      <section id="pin-grid" class="pin-grid" aria-live="polite"></section>
+      <p id="empty-state" class="empty-state" hidden>
+        Nenhuma ideia encontrada. Tenta outro termo.
+      </p>
+    </main>
+
+    <template id="pin-template">
+      <article class="pin-card">
+        <div class="pin-image-wrap">
+          <img class="pin-image" alt="" loading="lazy" />
+        </div>
+        <div class="pin-content">
+          <h2 class="pin-title"></h2>
+          <p class="pin-category"></p>
+          <button class="save-btn" type="button">Guardar</button>
+        </div>
+      </article>
+    </template>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,162 @@
+:root {
+  --bg: #f6f6f6;
+  --card: #ffffff;
+  --text: #1c1c1c;
+  --muted: #666;
+  --brand: #d73548;
+  --brand-dark: #b0293a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+  color: var(--text);
+  background: linear-gradient(180deg, #ffffff, var(--bg));
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #e6e6e6;
+  padding: 1rem 1.25rem;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: clamp(1.2rem, 2vw, 1.8rem);
+}
+
+.topbar p {
+  margin: 0.35rem 0 0.8rem;
+  color: var(--muted);
+}
+
+.search {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.search input {
+  flex: 1;
+  border: 1px solid #ddd;
+  border-radius: 999px;
+  padding: 0.7rem 1rem;
+  font: inherit;
+}
+
+.search button,
+.save-btn,
+.chip {
+  border: none;
+  border-radius: 999px;
+  padding: 0.65rem 1rem;
+  font: inherit;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.search button,
+.save-btn {
+  background: var(--brand);
+  color: white;
+  font-weight: 600;
+}
+
+.search button:hover,
+.save-btn:hover {
+  background: var(--brand-dark);
+}
+
+main {
+  padding: 1rem 1rem 2rem;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1rem;
+}
+
+.chip {
+  background: #ececec;
+  color: #333;
+}
+
+.chip.active {
+  background: #1f1f1f;
+  color: #fff;
+}
+
+.pin-grid {
+  columns: 1;
+  column-gap: 0.9rem;
+}
+
+@media (min-width: 600px) {
+  .pin-grid {
+    columns: 2;
+  }
+}
+
+@media (min-width: 900px) {
+  .pin-grid {
+    columns: 3;
+  }
+}
+
+@media (min-width: 1200px) {
+  .pin-grid {
+    columns: 4;
+  }
+}
+
+.pin-card {
+  break-inside: avoid;
+  background: var(--card);
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  margin-bottom: 0.9rem;
+  overflow: hidden;
+}
+
+.pin-image-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.pin-image {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.pin-content {
+  padding: 0.8rem 0.9rem 1rem;
+}
+
+.pin-title {
+  font-size: 1rem;
+  margin: 0;
+}
+
+.pin-category {
+  margin: 0.3rem 0 0.8rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.empty-state {
+  text-align: center;
+  color: var(--muted);
+  padding: 2rem 0;
+}
